@@ -1,0 +1,14 @@
+{
+  "name": "p47-smoke",
+  "version": "1.0.0",
+  "description": "A CLI that prints a random motivational quote",
+  "main": "index.js",
+  "bin": {
+    "p47-smoke": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["motivational", "quotes", "cli"],
+  "license": "MIT"
+}
